@@ -22,7 +22,6 @@ The main goal is to demonstrate **practical, real-world usage of asynchronous ev
 - Spring Boot 3
 - Apache Kafka
 - Spring Kafka
-- PostgreSQL
 - Testcontainers
 - Docker Compose
 
@@ -32,8 +31,7 @@ The main goal is to demonstrate **practical, real-world usage of asynchronous ev
 1. The API receives a request to create an order
 2. An `OrderCreatedEvent` is published to Kafka
 3. A Kafka consumer processes the event
-4. The order is persisted or updated
-5. Failures are handled using retry strategies and a Dead Letter Queue (DLQ)
+4. Failures are handled using retry strategies and a Dead Letter Queue (DLQ)
 
 ---
 
